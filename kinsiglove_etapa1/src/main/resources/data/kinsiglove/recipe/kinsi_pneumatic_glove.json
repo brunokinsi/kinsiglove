@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["BPB", "CMC", "SSS"],
+  "key": {
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "create:precision_mechanism" },
+    "C": { "item": "create:cogwheel" },
+    "M": { "item": "create:mechanical_piston" },
+    "S": { "item": "create:copper_sheet" }
+  },
+  "result": { "id": "kinsiglove:kinsi_pneumatic_glove", "count": 1 }
+}
